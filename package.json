@@ -12,7 +12,7 @@
     "eject": "react-scripts eject"
   },
   "dependencies": {
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "md5": "^2.2.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
